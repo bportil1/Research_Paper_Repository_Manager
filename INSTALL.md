@@ -105,7 +105,9 @@ PAH's central launcher, process supervision, and common workspace context are th
 
 The application contains a Research Search toolbar action that looks for `modules/paper_searcher/run.py` **inside the standalone Reference Manager checkout** and uses `127.0.0.1:8770` for the companion service. This snapshot contains an empty nested module directory and **does not provide the companion's source or a working search-provider implementation**.
 
-The repository includes historical nested-submodule metadata, but installation of that missing companion is not part of the core Reference Manager setup. Do not assume that running PAH setup or installing the `web` extra installs Research Search. Verify a separately supplied companion and its installation instructions before enabling this action.
+The repository includes historical nested-submodule metadata, but installation of that missing companion is not part of the core Reference Manager setup. **A separately installed Literature Review Collector is not automatically discovered or launched by this button.** The existing route checks whether port `8770` accepts a connection, and otherwise looks only for the historical nested `modules/paper_searcher/run.py` path. Its missing-module message still suggests recursive Git submodule initialization; that message is obsolete under the standalone-repository model.
+
+**Current independent-use procedure:** install and launch Literature Review Collector according to its own root `INSTALL.md`, using its default `127.0.0.1:8770` address, then open its `/research-search` page directly. Reference Manager's legacy action may reuse the service when that port is reachable, but a port check alone does not establish the service's identity or compatibility. Do not assume PAH setup, installing the `web` extra, or placing a sibling `Literature_Review_Collector` checkout makes that launcher functional. A proper standalone companion-discovery fix is outside this documentation patch.
 
 ## 7. Confirm the installation
 
