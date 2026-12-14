@@ -24,7 +24,7 @@ Research Paper Repository Manager organizes a collection of locally stored resea
 | Recovery evidence | Inspect operation history, checkpoints, and a recoverable paper report |
 | Optional orchestration | Run standalone or open separately managed instances through PAH |
 
-> **SCOPE** — This is a local PDF library manager, not an automatic scholarly literature retrieval service. A **Research Search** button is present, but it requires a separate companion checkout that is **not included in this repository snapshot**. Its availability and supported search providers depend on that companion installation.
+> **SCOPE** — This is a local PDF library manager, not an automatic scholarly literature retrieval service. A **Research Search** button is present, but it requires a separate companion checkout that is **not included in this repository snapshot**. Its availability and supported search providers depend on that companion installation. Research Search launch/reuse requires the PAH_Shared runtime policy contract and explicit effective permission; the local library does not. This guard does not verify provider-side enforcement in the missing companion.
 
 ## Quick start
 

@@ -173,6 +173,8 @@ If a job fails, inspect its displayed error and technical details; avoid launchi
 
 The **Research Search** button requests the separate `paper_searcher` application at local port **8770**, launching it from `modules/paper_searcher/run.py` when that source exists. The current provided repository snapshot does **not** include that companion's implementation. The button may therefore report that the module is missing.
 
+Research Search checks the live PAH policy before launch or reuse. Standalone use requires explicit process-level permission (see INSTALL.md); missing policy support, hard offline settings and managed host denial block the action. A previously launched companion is not automatically terminated by revocation, and a separately running listener is not automatically adopted. The companion itself must enforce policy before provider requests; this launch guard does not guarantee that an already-open companion window is offline.
+
 No automated paper discovery, external provider capability, or search-result ingestion is guaranteed by the Reference Manager package alone. Treat the companion as a separate installation with independently verified functionality.
 
 ## 14. PAH-managed instances

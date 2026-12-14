@@ -15,6 +15,7 @@ reference_manager = "reference_manager.integrations.pah:create_runtime_adapter"
 
 [project.optional-dependencies]
 web = ["Flask>=3.0,<4"]
+research = ["pah-shared>=0.4.1"]
 dev = ["pytest>=8", "Flask>=3.0,<4"]
 
 [tool.setuptools.packages.find]
